@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Polar Vista Safaris</title>
@@ -92,7 +94,25 @@
       color: #004080;
       margin-bottom: 5px;
     }
-
+    .social-media {
+      margin-top:15px;
+      text-align:center;
+    }
+    .soacial-media a {
+      color:#333;
+      font-size:18px;
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      transition:color 0.3s ease;
+    }
+    .social-media a hover{
+      color: #e1306c;
+    }
+    .social-media i{
+      font-size:24px;
+    }
     /* Footer */
     footer {
       background-color: #0077cc;
@@ -226,10 +246,18 @@
   </section>
 
   <footer>
-    &copy; 2025 Polar Vista Safaris. All rights reserved.
+    <div class="social-media">
+      <a href="https://www.instagram.com/polarvista_safaris" target="_blank"
+        aria-label="Instagram">
+        <i class="fab fa-instagram"></i>i>
+        <span>Follow us on Instagram</span>
+      </a>
+    </div>
+        &copy; 2025 Polar Vista Safaris. All rights reserved.
   </footer>
 
 </body>
 
 </html>
+
 
