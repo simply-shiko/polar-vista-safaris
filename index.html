@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polar Vista Safaris</title>
+  <style>
+    /* Reset & base styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f2f2f2;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-image: url('images/hero.jpg');
+      background-size: cover;
+      background-position: center;
+      height:100vh;
+      width: 100%;
+      margin-bottom: 40px;
+      box-shadow: inset 0 0 0 1000px rgba(0,0,0,0.2);
+    }
+
+    .hero-text {
+      display: none;
+    }
+    .hero {
+        transition: transfor, 2s ease;
+    }
+    .hero:hover {
+        transform: scale(1.03);
+    }
+
+    /* Sections */
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #0077cc;
+      margin-bottom: 15px;
+    }
+
+    .services ul,
+    .offers ul,
+    .additional-services ul {
+      list-style-type: disc;
+      margin-left: 20px;
+      line-height: 1.8;
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+    }
+
+    .offers ul li strong,
+    .additional-services li strong {
+      color: #004080;
+    }
+
+    /* Packages Section */
+    .packages {
+      background-color: #ffffff;
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .package {
+      margin-bottom: 25px;
+    }
+
+    .package h3 {
+      color: #004080;
+      margin-bottom: 5px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #0077cc;
+      color: white;
+      text-align: center;
+      padding: 15px 10px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      body {
+        font-size: 16px;
+      }
+      header {
+        padding: 15px;
+      }
+      section {
+        padding: 20px 15px;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        height: 250px;
+      }
+      .hero-text {
+        padding: 15px;
+        font-size: 0.95rem;
+      }
+      header h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+      }
+      footer {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Polar Vista Safaris</h1>
+    <p>Your Gateway to Wild Adventures</p>
+  </header>
+
+  <section class="hero">
+    <!-- <div class="hero-text"> 
+      <h2>Experience Africa's Wild Beauty</h2>
+      <p>Unforgettable safari journeys tailored for you</p>
+    </div>-->
+  </section>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Guided Wildlife Tours</li>
+      <li>Customized Safari Packages</li>
+      <li>Adventure Activities (e.g., hiking, birdwatching)</li>
+      <li>Cultural Experiences (e.g., local community visits)</li>
+      <li>Photography Safaris</li>
+      <li>Luxury Camping and Accommodation</li>
+      <li>Vehicle Rentals for Self-Drive Safaris</li>
+      <li>Tailor-made Itineraries for Special Occasions</li>
+    </ul>
+  </section>
+
+  <section class="additional-services">
+    <h2>Additional Services</h2>
+    <ul>
+      <li><strong>Airport Transfers:</strong> Convenient pickups and drop-offs</li>
+      <li><strong>Car Rentals:</strong> Self-drive options for flexibility</li>
+      <li><strong>Tailor-made Tours:</strong> Customized itineraries for special interests</li>
+      <li><strong>Hot Air Balloon Safaris:</strong> Unique bird's-eye view of wildlife</li>
+      <li><strong>Walking Safaris:</strong> Immersive, guided walks in nature</li>
+      <li><strong>Cultural Tours:</strong> Visits to local communities and learning experiences</li>
+      <li><strong>Safari Extensions:</strong> Add-ons like beach relaxation or city tours</li>
+      <li><strong>Special Occasion Packages:</strong> Weddings, honeymoons, anniversaries</li>
+      <li><strong>Group Tours:</strong> Join-in tours for like-minded travelers</li>
+      <li><strong>Travel Planning:</strong> Expert advice and booking services</li>
+    </ul>
+  </section>
+
+  <section class="packages">
+    <h2>Holiday Destination Packages</h2>
+
+    <div class="package">
+      <h3>Masai Mara National Reserve</h3>
+      <p><em>Witness the Great Migration</em> in one of Kenya’s most iconic safari destinations.</p>
+    </div>
+
+    <div class="package">
+      <h3>Serengeti National Park</h3>
+      <p><em>Endless plains and wildlife</em> await you in Tanzania’s premier safari experience.</p>
+    </div>
+
+    <div class="package">
+      <h3>Amboseli National Park</h3>
+      <p><em>Stunning views of Mt. Kilimanjaro</em> and large elephant herds make this a favorite.</p>
+    </div>
+
+    <div class="package">
+      <h3>Lake Nakuru National Park</h3>
+      <p><em>Pink flamingos and a rhino sanctuary</em> offer a colorful and unforgettable visit.</p>
+    </div>
+
+    <div class="package">
+      <h3>Maasai Mara - Lake Nakuru Combo</h3>
+      <p><em>Double the adventure</em> with this epic multi-park experience for true explorers.</p>
+    </div>
+
+    <h3>Packages Include:</h3>
+    <ul>
+      <li>Accommodation in luxury lodges or tented camps</li>
+      <li>Guided game drives with professional safari guides</li>
+      <li>All meals and refreshments</li>
+      <li>Ground transportation between destinations</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone: +254 701267244</strong></p>
+    <p><strong>Phone:+254 107579274</strong></p>
+    <p><strong>Address:</strong> Nairobi, Kenya</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Polar Vista Safaris. All rights reserved.
+  </footer>
+
+</body>
+</html>
